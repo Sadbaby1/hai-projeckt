@@ -219,10 +219,10 @@ training = [
 
 [package.metadata.requires-dev]
 training = [
-    { name = "matplotlib", specifier = ">=3.11.2" },
-    { name = "numpy", specifier = ">=2.5.5" },
+    { name = "matplotlib", specifier = ">=3.10.0" },
+    { name = "numpy", specifier = ">=2.4.6" },
     { name = "rasterio", specifier = ">=1.5.2" },
-    { name = "scikit-learn", specifier = ">=1.10.0" },
+    { name = "scikit-learn", specifier = ">=1.6.1" },
 ]
 
 [[package]]

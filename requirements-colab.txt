@@ -1,0 +1,13 @@
+# Keep Colab's preinstalled PyTorch and Torchvision.
+
+# Dataset processing and visualization
+numpy>=2.4.6
+rasterio>=1.5.2
+matplotlib>=3.10.0
+scikit-learn>=1.6.1
+
+# Pretrained model architecture
+segmentation-models-pytorch==0.6.0
+
+# Pretrained checkpoint download
+huggingface-hub>=1.33.0
