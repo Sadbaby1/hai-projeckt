@@ -33,3 +33,17 @@ results/
 
 # Frontend dependencies
 node_modules/
+# Local datasets
+FLAIR-HUB_TOY/
+datasets/
+
+# Training checkpoints
+checkpoints/
+
+# Model weights
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors

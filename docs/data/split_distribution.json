@@ -1,0 +1,326 @@
+{
+    "dataset": "FLAIR-HUB Toy",
+    "total_images": 250,
+    "splits": {
+        "train": {
+            "image_count": 185,
+            "image_percentage": 74.0,
+            "missing_classes": [
+                "Clear cut"
+            ],
+            "classes": [
+                {
+                    "class_id": 0,
+                    "name": "Building",
+                    "pixel_percentage": 4.759717374234587
+                },
+                {
+                    "class_id": 1,
+                    "name": "Greenhouse",
+                    "pixel_percentage": 0.3998545053842905
+                },
+                {
+                    "class_id": 2,
+                    "name": "Swimming pool",
+                    "pixel_percentage": 0.033783783783783786
+                },
+                {
+                    "class_id": 3,
+                    "name": "Impervious surface",
+                    "pixel_percentage": 8.635963233741554
+                },
+                {
+                    "class_id": 4,
+                    "name": "Pervious surface",
+                    "pixel_percentage": 3.6219993797508447
+                },
+                {
+                    "class_id": 5,
+                    "name": "Bare soil",
+                    "pixel_percentage": 5.647919113571579
+                },
+                {
+                    "class_id": 6,
+                    "name": "Water",
+                    "pixel_percentage": 3.775521355706292
+                },
+                {
+                    "class_id": 7,
+                    "name": "Snow",
+                    "pixel_percentage": 1.136631321262669
+                },
+                {
+                    "class_id": 8,
+                    "name": "Herbaceous vegetation",
+                    "pixel_percentage": 19.902688103753167
+                },
+                {
+                    "class_id": 9,
+                    "name": "Agricultural land",
+                    "pixel_percentage": 13.459278828388936
+                },
+                {
+                    "class_id": 10,
+                    "name": "Plowed land",
+                    "pixel_percentage": 3.9203932478621204
+                },
+                {
+                    "class_id": 11,
+                    "name": "Vineyard",
+                    "pixel_percentage": 3.421393729544975
+                },
+                {
+                    "class_id": 12,
+                    "name": "Deciduous",
+                    "pixel_percentage": 19.46534646523965
+                },
+                {
+                    "class_id": 13,
+                    "name": "Coniferous",
+                    "pixel_percentage": 7.71046612713788
+                },
+                {
+                    "class_id": 14,
+                    "name": "Brushwood",
+                    "pixel_percentage": 4.050214612806165
+                },
+                {
+                    "class_id": 15,
+                    "name": "Clear cut",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 16,
+                    "name": "Ligneous",
+                    "pixel_percentage": 0.00030517578125
+                },
+                {
+                    "class_id": 17,
+                    "name": "Mixed",
+                    "pixel_percentage": 0.02054987726984797
+                },
+                {
+                    "class_id": 18,
+                    "name": "Undefined",
+                    "pixel_percentage": 0.03797376478040541
+                }
+            ]
+        },
+        "validation": {
+            "image_count": 32,
+            "image_percentage": 12.8,
+            "missing_classes": [
+                "Clear cut",
+                "Ligneous",
+                "Mixed"
+            ],
+            "classes": [
+                {
+                    "class_id": 0,
+                    "name": "Building",
+                    "pixel_percentage": 7.054579257965088
+                },
+                {
+                    "class_id": 1,
+                    "name": "Greenhouse",
+                    "pixel_percentage": 2.9668807983398438
+                },
+                {
+                    "class_id": 2,
+                    "name": "Swimming pool",
+                    "pixel_percentage": 0.09641647338867188
+                },
+                {
+                    "class_id": 3,
+                    "name": "Impervious surface",
+                    "pixel_percentage": 11.545491218566895
+                },
+                {
+                    "class_id": 4,
+                    "name": "Pervious surface",
+                    "pixel_percentage": 8.040738105773926
+                },
+                {
+                    "class_id": 5,
+                    "name": "Bare soil",
+                    "pixel_percentage": 2.682018280029297
+                },
+                {
+                    "class_id": 6,
+                    "name": "Water",
+                    "pixel_percentage": 0.7556438446044922
+                },
+                {
+                    "class_id": 7,
+                    "name": "Snow",
+                    "pixel_percentage": 9.822273254394531
+                },
+                {
+                    "class_id": 8,
+                    "name": "Herbaceous vegetation",
+                    "pixel_percentage": 15.221917629241943
+                },
+                {
+                    "class_id": 9,
+                    "name": "Agricultural land",
+                    "pixel_percentage": 13.237881660461426
+                },
+                {
+                    "class_id": 10,
+                    "name": "Plowed land",
+                    "pixel_percentage": 0.20723342895507812
+                },
+                {
+                    "class_id": 11,
+                    "name": "Vineyard",
+                    "pixel_percentage": 3.4401416778564453
+                },
+                {
+                    "class_id": 12,
+                    "name": "Deciduous",
+                    "pixel_percentage": 12.920665740966797
+                },
+                {
+                    "class_id": 13,
+                    "name": "Coniferous",
+                    "pixel_percentage": 6.154131889343262
+                },
+                {
+                    "class_id": 14,
+                    "name": "Brushwood",
+                    "pixel_percentage": 5.789709091186523
+                },
+                {
+                    "class_id": 15,
+                    "name": "Clear cut",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 16,
+                    "name": "Ligneous",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 17,
+                    "name": "Mixed",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 18,
+                    "name": "Undefined",
+                    "pixel_percentage": 0.06427764892578125
+                }
+            ]
+        },
+        "test": {
+            "image_count": 33,
+            "image_percentage": 13.200000000000001,
+            "missing_classes": [
+                "Snow",
+                "Clear cut",
+                "Mixed"
+            ],
+            "classes": [
+                {
+                    "class_id": 0,
+                    "name": "Building",
+                    "pixel_percentage": 8.237619111032197
+                },
+                {
+                    "class_id": 1,
+                    "name": "Greenhouse",
+                    "pixel_percentage": 4.026933149857954
+                },
+                {
+                    "class_id": 2,
+                    "name": "Swimming pool",
+                    "pixel_percentage": 0.035800355853456436
+                },
+                {
+                    "class_id": 3,
+                    "name": "Impervious surface",
+                    "pixel_percentage": 12.998176343513258
+                },
+                {
+                    "class_id": 4,
+                    "name": "Pervious surface",
+                    "pixel_percentage": 2.458872939601089
+                },
+                {
+                    "class_id": 5,
+                    "name": "Bare soil",
+                    "pixel_percentage": 1.5751694187973484
+                },
+                {
+                    "class_id": 6,
+                    "name": "Water",
+                    "pixel_percentage": 11.957561608516809
+                },
+                {
+                    "class_id": 7,
+                    "name": "Snow",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 8,
+                    "name": "Herbaceous vegetation",
+                    "pixel_percentage": 20.55165839917732
+                },
+                {
+                    "class_id": 9,
+                    "name": "Agricultural land",
+                    "pixel_percentage": 6.945523348721591
+                },
+                {
+                    "class_id": 10,
+                    "name": "Plowed land",
+                    "pixel_percentage": 6.072027033025568
+                },
+                {
+                    "class_id": 11,
+                    "name": "Vineyard",
+                    "pixel_percentage": 2.232915704900568
+                },
+                {
+                    "class_id": 12,
+                    "name": "Deciduous",
+                    "pixel_percentage": 18.297149195815578
+                },
+                {
+                    "class_id": 13,
+                    "name": "Coniferous",
+                    "pixel_percentage": 1.7718806411280776
+                },
+                {
+                    "class_id": 14,
+                    "name": "Brushwood",
+                    "pixel_percentage": 2.666265314275568
+                },
+                {
+                    "class_id": 15,
+                    "name": "Clear cut",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 16,
+                    "name": "Ligneous",
+                    "pixel_percentage": 0.09300925514914772
+                },
+                {
+                    "class_id": 17,
+                    "name": "Mixed",
+                    "pixel_percentage": 0.0
+                },
+                {
+                    "class_id": 18,
+                    "name": "Undefined",
+                    "pixel_percentage": 0.0794381806344697
+                }
+            ]
+        }
+    },
+    "unseen_evaluation_classes": {
+        "validation": [],
+        "test": []
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "total_dataset_pairs": 250,
+    "total_assigned_pairs": 250,
+    "total_geographical_groups": 160,
+    "missing_pairs": 0,
+    "unexpected_pairs": 0,
+    "splits": {
+        "train": {
+            "image_count": 185,
+            "group_count": 112
+        },
+        "validation": {
+            "image_count": 32,
+            "group_count": 24
+        },
+        "test": {
+            "image_count": 33,
+            "group_count": 24
+        }
+    },
+    "group_overlap": {
+        "train vs validation": 0,
+        "train vs test": 0,
+        "validation vs test": 0
+    },
+    "errors": [],
+    "validation_passed": true
+}

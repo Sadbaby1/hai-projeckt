@@ -1,0 +1,159 @@
+{
+    "dataset": "FLAIR-HUB Toy",
+    "total_images": 250,
+    "total_pixels": 65536000,
+    "classes": [
+        {
+            "class_id": 0,
+            "name": "Building",
+            "color": "#db0e9a",
+            "pixel_count": 3612700,
+            "pixel_percentage": 5.512542724609375,
+            "image_count": 91
+        },
+        {
+            "class_id": 1,
+            "name": "Greenhouse",
+            "color": "#9999ff",
+            "pixel_count": 791156,
+            "pixel_percentage": 1.2072082519531249,
+            "image_count": 11
+        },
+        {
+            "class_id": 2,
+            "name": "Swimming pool",
+            "color": "#3de6eb",
+            "pixel_count": 27569,
+            "pixel_percentage": 0.04206695556640625,
+            "image_count": 21
+        },
+        {
+            "class_id": 3,
+            "name": "Impervious surface",
+            "color": "#f80c00",
+            "pixel_count": 6281098,
+            "pixel_percentage": 9.584194946289063,
+            "image_count": 114
+        },
+        {
+            "class_id": 4,
+            "name": "Pervious surface",
+            "color": "#938e7b",
+            "pixel_count": 2643765,
+            "pixel_percentage": 4.034065246582031,
+            "image_count": 108
+        },
+        {
+            "class_id": 5,
+            "name": "Bare soil",
+            "color": "#a97101",
+            "pixel_count": 3100299,
+            "pixel_percentage": 4.730680847167969,
+            "image_count": 36
+        },
+        {
+            "class_id": 6,
+            "name": "Water",
+            "color": "#1553ae",
+            "pixel_count": 2928808,
+            "pixel_percentage": 4.46900634765625,
+            "image_count": 39
+        },
+        {
+            "class_id": 7,
+            "name": "Snow",
+            "color": "#ffffff",
+            "pixel_count": 1375180,
+            "pixel_percentage": 2.098358154296875,
+            "image_count": 9
+        },
+        {
+            "class_id": 8,
+            "name": "Herbaceous vegetation",
+            "color": "#55ff00",
+            "pixel_count": 12706915,
+            "pixel_percentage": 19.38921356201172,
+            "image_count": 193
+        },
+        {
+            "class_id": 9,
+            "name": "Agricultural land",
+            "color": "#fff30d",
+            "pixel_count": 8238612,
+            "pixel_percentage": 12.571124267578124,
+            "image_count": 70
+        },
+        {
+            "class_id": 10,
+            "name": "Plowed land",
+            "color": "#e4df7c",
+            "pixel_count": 2443919,
+            "pixel_percentage": 3.7291244506835937,
+            "image_count": 21
+        },
+        {
+            "class_id": 11,
+            "name": "Vineyard",
+            "color": "#660082",
+            "pixel_count": 2141005,
+            "pixel_percentage": 3.2669143676757812,
+            "image_count": 15
+        },
+        {
+            "class_id": 12,
+            "name": "Deciduous",
+            "color": "#46e483",
+            "pixel_count": 12106744,
+            "pixel_percentage": 18.473425292968752,
+            "image_count": 176
+        },
+        {
+            "class_id": 13,
+            "name": "Coniferous",
+            "color": "#194a26",
+            "pixel_count": 4408844,
+            "pixel_percentage": 6.727362060546875,
+            "image_count": 70
+        },
+        {
+            "class_id": 14,
+            "name": "Brushwood",
+            "color": "#f3a60d",
+            "pixel_count": 2680546,
+            "pixel_percentage": 4.090188598632812,
+            "image_count": 128
+        },
+        {
+            "class_id": 15,
+            "name": "Clear cut",
+            "color": "#8ab3a0",
+            "pixel_count": 0,
+            "pixel_percentage": 0.0,
+            "image_count": 0
+        },
+        {
+            "class_id": 16,
+            "name": "Ligneous",
+            "color": "#c5dc42",
+            "pixel_count": 8194,
+            "pixel_percentage": 0.012503051757812501,
+            "image_count": 3
+        },
+        {
+            "class_id": 17,
+            "name": "Mixed",
+            "color": "#6b714f",
+            "pixel_count": 9966,
+            "pixel_percentage": 0.015206909179687499,
+            "image_count": 1
+        },
+        {
+            "class_id": 18,
+            "name": "Undefined",
+            "color": "#000000",
+            "pixel_count": 30680,
+            "pixel_percentage": 0.04681396484375,
+            "image_count": 13
+        }
+    ]
+}
