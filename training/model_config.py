@@ -19,7 +19,10 @@ from hai_projeckt.ml.model_config import (
 BATCH_SIZE = 2
 
 # Lower learning rate for pretrained model fine-tuning.
-LEARNING_RATE = 0.0001
+LEARNING_RATE = 1e-6
+
+# Preserve pretrained BN running statistics; affine parameters remain trainable.
+FREEZE_BN_STATISTICS = True
 
 # Seed for reproducible experiments.
 RANDOM_SEED = 42
