@@ -17,6 +17,8 @@ def validate_one_epoch(
     val_loader,
     criterion,
     device,
+    *,
+    return_confusion_matrix=False,
 ):
     """Evaluate the segmentation model for one epoch."""
 
@@ -121,7 +123,7 @@ def validate_one_epoch(
     )
 
     # Return the validation results.
-    return {
+    results = {
         "loss": epoch_loss,
         "pixel_accuracy": pixel_accuracy,
         "mean_iou": mean_iou,
@@ -132,3 +134,8 @@ def validate_one_epoch(
         "processed_batches": processed_batches,
         "skipped_batches": skipped_batches,
     }
+
+    # Keep training history unchanged unless explicitly requested.
+    if return_confusion_matrix:
+        results["confusion_matrix"] = total_matrix.cpu().tolist()
+    return results
