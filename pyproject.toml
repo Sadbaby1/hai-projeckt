@@ -7,7 +7,11 @@ authors = [
     { name = "Sadae Negbane", email = "sadatenegbane@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy>=2.4.6",
+    "onnxruntime>=1.32.0",
+    "rasterio>=1.5.2",
+]
 
 
 [build-system]
@@ -19,7 +23,5 @@ build-backend = "uv_build"
 # GPU training dependencies are managed separately in Colab.
 training = [
     "matplotlib>=3.10.0",
-    "numpy>=2.4.6",
-    "rasterio>=1.5.2",
     "scikit-learn>=1.6.1",
 ]
