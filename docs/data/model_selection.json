@@ -1,0 +1,11 @@
+{
+  "run_name": "pretrained_finetune_20261213T174208959721Z",
+  "checkpoint_epoch": 0,
+  "checkpoint_sha256": "f0dad0d71b7cebcfc5272a881662262883a78f47b86bfd56d49d879120d4aa91",
+  "splits_sha256": "1144cd5e11b6bd7e23ea8e342c0287405a1c76a3b420a2a8bdf8b1e0255d5075",
+  "evaluation_commit": "853410f0e53787dbea654cbd1afa0a1540798e09",
+  "selection_metric": "validation mean IoU",
+  "validation_miou": 0.549491324270095,
+  "reason": "Epoch zero achieved the highest validation mIoU; exact pretrained state match.",
+  "test_based_selection": false
+}

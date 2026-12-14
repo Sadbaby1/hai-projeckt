@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "synthetic",
+      "max_abs_error": 5.340576171875e-05,
+      "logits_close": true,
+      "pixel_agreement": 1.0
+    },
+    {
+      "case": "validation_0",
+      "max_abs_error": 1.7881393432617188e-05,
+      "logits_close": true,
+      "pixel_agreement": 1.0
+    },
+    {
+      "case": "validation_15",
+      "max_abs_error": 2.288818359375e-05,
+      "logits_close": true,
+      "pixel_agreement": 1.0
+    },
+    {
+      "case": "validation_31",
+      "max_abs_error": 7.390975952148438e-05,
+      "logits_close": true,
+      "pixel_agreement": 1.0
+    }
+  ],
+  "onnx_sha256": "ca4bd3a97dff04f13f8d848e8f11dca31a6665167f2b2f0e4f315db853c71a53",
+  "checkpoint_sha256": "f0dad0d71b7cebcfc5272a881662262883a78f47b86bfd56d49d879120d4aa91",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6",
+    "segmentation-models-pytorch": "0.6.0"
+  },
+  "rtol": 0.001,
+  "atol": 0.001,
+  "minimum_pixel_agreement": 0.999
+}
